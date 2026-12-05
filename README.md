@@ -1,7 +1,7 @@
-### About me
-
+### Oh, Hi!
+<hr>
 I'm Vince Beltrano, A Multidisciplinary Learner, Programmer, and Artist.
-Currently studying in Technological University of the Philippines (TUP).
+Currently a student in Technological University of the Philippines (TUP).
 
 ### Languages
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
